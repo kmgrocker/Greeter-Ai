@@ -1,0 +1,5 @@
+{
+  "name": "AI Event Card Generator",
+  "description": "Create unique, AI-powered invitation cards for any occasion. Select an event, fill in the details, and let Gemini generate a beautiful, custom background for your card.",
+  "requestFramePermissions": []
+}
